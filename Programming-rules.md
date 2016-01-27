@@ -1,4 +1,4 @@
-# Nimeäminen
+## Nimeäminen
 
 * Metodit alkaa verbillä.
 
