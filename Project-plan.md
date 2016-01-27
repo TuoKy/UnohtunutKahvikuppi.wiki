@@ -1,4 +1,4 @@
-# Team (Add link)
+# [Team](Team & communication channels)
 
 # Purpose
 
