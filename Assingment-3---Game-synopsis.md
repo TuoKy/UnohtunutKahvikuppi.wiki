@@ -30,4 +30,6 @@ As project management we use Scrum and Kanban. You can see our communication cha
 
 We'll use Unity as our main game developement platform. For 3D graphics we use Blender and for 2D graphics we use various softwares such as Paint.Net, Gimp and Photoshop.
 
+We plan to create one piece of product at time. Our first goal for example is to create basic movement with multiplayer connection.
+
 As for time resource, we have time to create our game until 20.4.2016.
