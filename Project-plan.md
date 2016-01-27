@@ -4,11 +4,17 @@ Purpose of this document is to tell about project members, purpose of project, w
 Team members, their main roles and listed hours are listed in linked page   
 # [Purpose](Assingment 3   Game synopsis)
 Project will start doing simple game and progress created product further with each production cycle.  
+
+
+![baseUseCase](http://student.labranet.jamk.fi/~H3408/asd/baseUseCase.PNG)  
+This use case shows basic functionality that will be done in first version. Other functional requirements will be added to project later.
+
 Project will make use of:
 * Unity3D
 * Trello
 * Slack
 * Blender 
+
  
 # Timetable
 Project will start 27.1 and will end 20.4 to presentation.
