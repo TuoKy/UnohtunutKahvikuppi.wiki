@@ -1,13 +1,22 @@
 # Frequently Asked Questions & Common errors
 
+## Errors
+
 ### Git won't let me commit!
 
 Close Unity. Some of the project files might be in use.
 
+## Questions
+
+### Why?
+
+Because of D E T E R M I N A T I O N.
+
 ### How do I game design?
 
-[GDC](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ)
+[Game Maker's Toolkit](https://www.youtube.com/channel/UCqJ-Xo29CKyLTjn6z2XwYAw) - Short and informative.
 
-[Extra Credits](https://www.youtube.com/user/ExtraCreditz)
+[GDC](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ) - Long Recordings of various Game Dev Conference speeches.
 
-[Game Maker's Toolkit](https://www.youtube.com/channel/UCqJ-Xo29CKyLTjn6z2XwYAw)
+[Extra Credits](https://www.youtube.com/user/ExtraCreditz) - Short well together put videos. Sometimes uninformative and awful voice.
+
