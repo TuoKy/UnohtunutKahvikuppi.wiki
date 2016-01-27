@@ -2,12 +2,13 @@
 Purpose of this document is to tell about project members, purpose of project, way the project will progress and how documentation will be done 
 # [Team](Team & communication channels)
 Team members, their main roles and listed hours are listed in linked page   
-# [Purpose](Assingment 3 Game synopsis)
+# [Purpose](Assingment 3   Game synopsis)
 Project will start doing simple game and progress created product further with each production cycle.  
 Project will make use of:
 * Unity3D
 * Trello
-* Slack 
+* Slack
+* Blender 
  
 # Timetable
 Project will start 27.1 and will end 20.4 to presentation.
