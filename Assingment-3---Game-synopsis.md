@@ -24,3 +24,8 @@ Primarily we want to make games we like to play ourselves and target group refle
 
 ![](http://cache3.asset-cache.net/xd/472986842.jpg?v=1&c=IWSAsset&k=2&d=62CA815BFB1CE48056FB02E677A4D02FD6D7111452E48A17C13EF8C4C495E856C4AA73DD687CA54D)
 
+## Methods
+
+As project management we use Scrum and Kanban. You can see our communication channels [here.](https://github.com/JAMK-GameDev/UnohtunutKahvikuppi/wiki/Team-&-communication-channels)
+
+We'll use Unity as our main game developement platform. For 3D graphics we use Blender and for 2D graphics we use various softwares such as Paint.Net, Gimp and Photoshop.
