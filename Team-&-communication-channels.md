@@ -3,7 +3,33 @@
 Tuomas Kyttä - Manager  
 Arttu Heinonen - Game Designer  
 Mikko Leppänen - Code slav  
-Aki Pylväläinen - Art Director  
+Aki Pylväläinen - Art Director 
+
+## Hours
+###Kyttä  
+Day | Hours | Description
+------------ | ------------- | -------------
+2.7 | 1h | Edited wiki
+|  | 
+
+###Heinonen  
+Day | Hours | Description
+------------ | ------------- | -------------
+|  | 
+|  | 
+
+###Leppänen 
+Day | Hours | Description
+------------ | ------------- | -------------
+|  | 
+|  | 
+
+###Pylväläinen   
+Day | Hours | Description
+------------ | ------------- | -------------
+|  |
+|  | 
+
 # Communication channels
 
 https://trello.com/b/lTmP04qm
