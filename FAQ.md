@@ -1,4 +1,4 @@
-# Frequently Asked Questions & Common errrors
+# Frequently Asked Questions & Common errors
 
 ### Git won't let me commit!
 
