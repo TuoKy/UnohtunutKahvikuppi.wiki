@@ -16,4 +16,8 @@ Core idea of this game is to have fun and intense brawling experience with frien
 
 ## Game Developement
 
-We'd like to create game, which would be fun to play. That's why we want to focus on main gameplay loop with good animations and gamefeel. Creating multiplayer focused arena brawler we can do just that. Our game idea is huge and requires a lot of developement if fully implemented, but for the game programming cource we'd be happy if we could finish a nice combat gameplay. 
+We'd like to create game, which would be fun to play. That's why we want to focus on main gameplay loop with good animations and gamefeel. Creating multiplayer focused arena brawler we can do just that. Our game idea is huge and requires a lot of developement if fully implemented, but for the game programming cource we'd be happy if we could finish a nice combat gameplay. Realistic graphics, huge character roster and balanced gameplay are at lower priority.
+
+## Target Group
+
+Primarily we want to make games we like to play ourselves and target group reflects that. People who'd like to play multiplayer brawler with their friends. 
