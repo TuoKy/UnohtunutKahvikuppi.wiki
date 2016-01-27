@@ -1,7 +1,20 @@
+#Intro
+Purpose of this document is to tell about project members, purpose of project, way the project will progress and how documentation will be done 
 # [Team](Team & communication channels)
 Team members, their main roles and listed hours are listed in linked page   
-# [Purpose]()
-# When
+# [Purpose](Assingment 3 Game synopsis)
+Project will start doing simple game and progress created product further with each production cycle.  
+Project will make use of:
+* Unity3D
+* Trello
+* Slack 
+ 
+# Timetable
 Project will start 27.1 and will end 20.4 to presentation.
 
-Project will use Scrum-ban and Kanban table con be found [here](https://trello.com/b/lTmP04qm/game-developement)  
+Project will be divided in cycles where tickets from backlog will be chosen and added to current workload. If workload is empty a new cycle can be started earlier.
+
+Project will use Scrum-ban and Kanban table can be found [here](https://trello.com/b/lTmP04qm/game-developement)
+
+#Documentation
+Team will write installation guide and user guide of the end product.  
