@@ -6,6 +6,8 @@ Mikko Leppänen - Code slav
 
 Aki Pylväläinen - Art Director
 
-https://trello.com/unohtunutkahvikuppi
+# Communication channels
+
+https://trello.com/b/lTmP04qm
 
 https://jamk-gamedev.slack.com/messages/team-fist-strong/
