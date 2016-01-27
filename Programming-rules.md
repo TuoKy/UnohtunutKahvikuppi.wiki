@@ -1,5 +1,5 @@
-## Nimeäminen
+## Naming
 
-* Metodit alkaa verbillä.
+* Methods start with verbs.
 
-* Muuttujat kuvaavia, mieluusti substanttiivejä.
+* Variables preferably subjectives. Be descriptive.
