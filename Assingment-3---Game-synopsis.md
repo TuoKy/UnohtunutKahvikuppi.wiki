@@ -11,3 +11,7 @@ Players try to push and attack other players of the stage. More attacks player h
 ![smashing](http://www.smashbros.com/us/images/howto/entry9-2.jpg)
 
 Core idea of this game is to have fun and intense brawling experience with friends. Controls should be tight and fighting should feel intense. Game mechanics are easy to understand, but difficult to master.
+
+![gang beats](http://cdn.gamer-network.net/2014/usgamer/Gang-Beasts-2.jpg)
+
+
