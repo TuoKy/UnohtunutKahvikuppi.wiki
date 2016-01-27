@@ -1,4 +1,4 @@
-# Game Synopsis
+# Knockout Arena - Game Synopsis
 
 ## Description
 
@@ -14,4 +14,6 @@ Core idea of this game is to have fun and intense brawling experience with frien
 
 ![gang beats](http://cdn.gamer-network.net/2014/usgamer/Gang-Beasts-2.jpg)
 
+## Game Developement
 
+We'd like to create game, which would be fun to play. That's why we want to focus on main gameplay loop with good animations and gamefeel. Creating multiplayer focused arena brawler we can do just that. Our game idea is huge and requires a lot of developement if fully implemented, but for the game programming cource we'd be happy if we could finish a nice combat gameplay. 
