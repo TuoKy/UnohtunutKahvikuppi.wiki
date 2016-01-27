@@ -21,3 +21,6 @@ We'd like to create game, which would be fun to play. That's why we want to focu
 ## Target Group
 
 Primarily we want to make games we like to play ourselves and target group reflects that. People who'd like to play multiplayer brawler with their friends. 
+
+![](http://cache3.asset-cache.net/xd/472986842.jpg?v=1&c=IWSAsset&k=2&d=62CA815BFB1CE48056FB02E677A4D02FD6D7111452E48A17C13EF8C4C495E856C4AA73DD687CA54D)
+
