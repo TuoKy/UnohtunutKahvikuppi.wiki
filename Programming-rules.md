@@ -1,5 +1,7 @@
 ## Naming
 
+* Be descriptive.
+
 * Methods start with verbs.
 
-* Variables preferably subjectives. Be descriptive.
+* Variables preferably subjectives. 
