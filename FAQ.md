@@ -6,6 +6,10 @@
 
 Close Unity. Some of the project files might be in use.
 
+### Github says files are too large
+
+Did you build locally? Don't try accidentally upload them to github.
+
 ## Questions
 
 ### Why?
