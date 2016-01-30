@@ -9,8 +9,8 @@ Aki Pylväläinen - Art Director
 ###Kyttä  
 Day | Hours | Description
 ------------ | ------------- | -------------
-2.7 | 1h | Edited wiki
-|  | 
+27.1 | 1h | Edited wiki
+30.1| 3h | Studied basics of networking with Unet. Made basic multiplayer game proto
 
 ###Heinonen  
 Day | Hours | Description
