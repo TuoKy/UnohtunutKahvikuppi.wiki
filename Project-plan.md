@@ -1,7 +1,7 @@
 #Intro
 Purpose of this document is to tell about project members, purpose of project, way the project will progress and how documentation will be done 
-# [Team](Team & communication channels)
-Team members, their main roles and listed hours are listed in linked page   
+# [Team & commonication plan](Team & communication channels)
+Team members, their main roles and listed hours are listed in linked page.    
 # [Purpose](Assingment 3   Game synopsis)
 Project will start doing simple game and progress created product further with each production cycle.  
 
