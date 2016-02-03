@@ -11,6 +11,7 @@ Smash and Gangbeast combined. Knockout style arena game. Players controls a char
 * Multiplayer.
 * Action oriented gameplay.
 * Easy to learn, hard to master.
+* In 3D
 
 # Genre
 Multiplayer arena brawler.
