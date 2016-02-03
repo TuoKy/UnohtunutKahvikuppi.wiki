@@ -9,6 +9,11 @@ Project will start doing simple game and progress created product further with e
 ![baseUseCase](http://student.labranet.jamk.fi/~H3408/asd/baseUseCase.PNG)  
 This use case shows basic functionality that will be done in first version. Other functional requirements will be added to project later.
 
+Use case below illustrates basic functions player can do with controlled character:
+![GameUseCase](http://student.labranet.jamk.fi/~H3408/asd/gameUseCase.PNG)  
+
+
+
 Project will make use of:
 * Unity3D
 * Trello
