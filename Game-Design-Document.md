@@ -6,6 +6,7 @@ Smash and gangbeast combined
 * Multiplayer.
 * Action oriented gameplay.
 * Easy to learn, hard to master.
+
 # Genre
 Multiplayer arena brawler.
 # Concept art
