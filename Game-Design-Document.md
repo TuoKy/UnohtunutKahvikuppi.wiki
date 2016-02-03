@@ -3,9 +3,9 @@ Knockout arena game. Game where player controlls a character and tries to knock 
 # Description
 Smash and gangbeast combined
 # Key features
-* Multiplayer
-* Action oriented gameplay
-* Easy to learn, hard to master
+* Multiplayer.
+* Action oriented gameplay.
+* Easy to learn, hard to master.
 # Genre
 Multiplayer arena brawler.
 # Concept art
