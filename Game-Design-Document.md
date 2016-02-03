@@ -1,7 +1,7 @@
 # Introduction
 Greetings! This is Knockout Arena game design document. Here everything is documented related to the game design.
 # Description
-Smash and Gangbeast combined. Knockout style arena game. Players controls a character and tries to knock other players off the arena. When player hit other player, the other player is knocked back. Every time this occurs knock back is a bit longer. Player who knocks other player out of bounds more often wins the match.
+Smash and Gangbeast combined. Knockout style arena game. Players controls a character and tries to knock other players off the arena. When player hits other player, the other player is knocked back. Every time this occurs knock back is a bit longer. Player who knocks other player out of bounds more often wins the match.
 ## Influences
 * Gangbeats : Fun & simple multiplayer experience.
 * Super Smash Bros. : Flashy and fun combat. Core scoring mechanics seem more interesting than regular HP meter.
