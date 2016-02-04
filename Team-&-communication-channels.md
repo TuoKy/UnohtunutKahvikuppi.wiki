@@ -19,6 +19,7 @@ Day | Hours | Description
 3.2. | 1h | Edited wiki
 3.2. | 2h | Modeled dummy character
 4.2. | 2h | Studied UI and SceneManager
+4.2. | 2h | Main menu sketch and camera options
 
 ###Leppänen 
 Day | Hours | Description
