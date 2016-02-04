@@ -15,8 +15,10 @@ Day | Hours | Description
 ###Heinonen  
 Day | Hours | Description
 ------------ | ------------- | -------------
-|  | 
-|  | 
+27.1.| 2h | Edited wiki
+3.2. | 1h | Edited wiki
+3.2. | 2h | Modeled dummy character
+4.2. | 2h | Studied UI and SceneManager
 
 ###Leppänen 
 Day | Hours | Description
