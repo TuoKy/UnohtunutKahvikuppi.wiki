@@ -20,6 +20,7 @@ Day | Hours | Description
 3.2. | 2h | Modeled dummy character
 4.2. | 2h | Studied UI and SceneManager
 4.2. | 2h | Main menu sketch and camera options
+5.2. | 1h | Start & Exit button functions.
 
 ###Leppänen 
 Day | Hours | Description
