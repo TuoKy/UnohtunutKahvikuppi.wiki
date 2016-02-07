@@ -32,8 +32,11 @@ Day | Hours | Description
 ###Pylväläinen   
 Day | Hours | Description
 ------------ | ------------- | -------------
-|  |
-|  | 
+27.1 | 5h | Concept art
+3.2  | 2h | Concept art
+4.2  | 1h | Concept art
+6.2  | 7h | Modelled player character
+7.2  | 6h | Modelled player character
 
 # Communication channels
 
