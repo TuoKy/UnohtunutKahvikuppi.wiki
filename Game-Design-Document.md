@@ -16,6 +16,6 @@ Smash and Gangbeast combined. Knockout style arena game. Players controls a char
 # Genre
 Multiplayer arena brawler.
 # Concept art
-??
+![](http://student.labranet.jamk.fi/~H3187/knockout_arena/concept_art/ka-characters.png)
 # Platform(s)
 PC
