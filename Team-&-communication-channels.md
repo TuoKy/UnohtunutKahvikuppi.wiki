@@ -37,6 +37,7 @@ Day | Hours | Description
 4.2  | 1h | Concept art
 6.2  | 7h | Modelled player character
 7.2  | 6h | Modelled player character
+10.2 | 3h | Coded player jumping
 
 # Communication channels
 
