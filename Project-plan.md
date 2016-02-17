@@ -28,6 +28,9 @@ Project will be divided in cycles where tickets from backlog will be chosen and 
 
 Project will use Scrum-ban and Kanban table can be found [here](https://trello.com/b/lTmP04qm/game-developement)
 
+[Project unprofessional and living timetable](https://docs.google.com/spreadsheets/d/1JSRx3BGqg3-mPctc0WB3nSyuWxCkXgNFrX-GwzPIoPs/edit?usp=sharing)
+
+
 #Documentation
 Team will write installation guide and user guide of the end product.   
 [Programming guidelines](Programming guidelines) 
