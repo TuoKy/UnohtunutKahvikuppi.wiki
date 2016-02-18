@@ -21,7 +21,7 @@
 #### Perustoiminnot
 
 - **Hae projekti koneelle**  
-  `git clone https://github.com/https://github.com/JAMK-GameDev/UnohtunutKahvikuppi.git`
+  `git clone https://github.com/JAMK-GameDev/UnohtunutKahvikuppi.git`
 
 
 - **Hae päivitykset**  
