@@ -15,9 +15,14 @@ Smash and Gangbeast combined. Knockout style arena game. Players controls a char
 
 # Genre
 Multiplayer arena brawler.
-# Concept art
+# Desing
+## Art direction
+Games art direction is heavily influenced by Pokemon with our artists (Aki) own flavor.
+##  Concept art
 ![](http://student.labranet.jamk.fi/~H3187/knockout_arena/concept_art/ka-characters.png)
 ![](http://student.labranet.jamk.fi/~H3187/knockout_arena/concept_art/ka-mockup.png)
 ![](http://student.labranet.jamk.fi/~H3187/knockout_arena/concept_art/ka-character-moves.png)
+## Sound design
+As the games aesthetic is cartoony, playful and action oriented sound design should follow that. Sound effects doesn't need to be realistic. 
 # Platform(s)
 PC
