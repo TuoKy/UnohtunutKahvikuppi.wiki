@@ -35,9 +35,17 @@ Day | Hours | Description
 27.1 | 5h | Concept art
 3.2  | 2h | Concept art
 4.2  | 1h | Concept art
-6.2  | 7h | Modelled player character
-7.2  | 6h | Modelled player character
+6.2  | 7h | Modelled test character
+7.2  | 6h | Modelled test character
 10.2 | 3h | Coded player jumping
+17.2 | 4h | Coded player movement
+22.2 | 5h | Modelled player character
+24.2 | 4h | Modelled player character
+25.2 | 1h | Modelled player character
+3.3  | 3h | Created armature for player
+4.3  | 2h | Created armature for player
+6.3  | 3h | Animated player character
+7.3  | 4h | Animated player character
 
 # Communication channels
 
