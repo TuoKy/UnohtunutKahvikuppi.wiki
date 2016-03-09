@@ -46,6 +46,7 @@ Day | Hours | Description
 4.3  | 2h | Created armature for player
 6.3  | 3h | Animated player character
 7.3  | 4h | Animated player character
+8.3  | 2h | Hadouken animation
 
 # Communication channels
 
