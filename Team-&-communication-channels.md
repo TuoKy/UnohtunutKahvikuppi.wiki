@@ -47,6 +47,12 @@ Day | Hours | Description
 6.3  | 3h | Animated player character
 7.3  | 4h | Animated player character
 8.3  | 2h | Hadouken animation
+9.3  | 4h | Animated player character
+10.3 | 2h | Made UV map
+14.3 | 3h | Made texture
+16.3 | 4h | Made hadouken prefab
+17.3 | 1h | Coded double jump
+19.3 | 1h | Animated double jump
 
 # Communication channels
 
