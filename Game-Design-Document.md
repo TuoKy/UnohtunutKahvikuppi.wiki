@@ -24,5 +24,7 @@ Games art direction is heavily influenced by Pokemon with our artists (Aki) own 
 ![](http://student.labranet.jamk.fi/~H3187/knockout_arena/concept_art/ka-character-moves.png)
 ## Sound design
 As the games aesthetic is cartoony, playful and action oriented sound design should follow that. Sound effects doesn't need to be realistic. 
+## Player classes
+![GameUseCase](http://student.labranet.jamk.fi/~H3408/asd/PlayerHasClasses.PNG)  
 # Platform(s)
 PC
