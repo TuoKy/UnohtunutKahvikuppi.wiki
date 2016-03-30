@@ -53,6 +53,8 @@ Day | Hours | Description
 16.3 | 4h | Made hadouken prefab
 17.3 | 1h | Coded double jump
 19.3 | 1h | Animated double jump
+23.3 | 2h | Modelled barrel
+24.3 | 2h | Sketched logo and buttons
 
 # Communication channels
 
