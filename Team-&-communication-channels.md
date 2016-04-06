@@ -55,6 +55,8 @@ Day | Hours | Description
 19.3 | 1h | Animated double jump
 23.3 | 2h | Modelled barrel
 24.3 | 2h | Sketched logo and buttons
+30.3 | 1h | Drew button textures
+6.4  | 7h | Modelled Copterman
 
 # Communication channels
 
