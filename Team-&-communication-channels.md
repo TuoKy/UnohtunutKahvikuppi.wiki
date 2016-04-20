@@ -1,7 +1,7 @@
 # Team & responsibilities
 
 Tuomas Kyttä - Manager - Network  
-Arttu Heinonen - Game Designer - Gameplay  
+Arttu Heinonen - Game Designer - Gameplay code 
 Mikko Leppänen - Code slav - Game structure & menus  
 Aki Pylväläinen - Art Director - Graphics and animation  
 
