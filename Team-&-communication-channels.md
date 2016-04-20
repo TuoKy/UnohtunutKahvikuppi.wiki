@@ -22,11 +22,17 @@ Day | Hours | Description
 14.3| 4h | Project structure planning and helping others.
 16.3 | 7h | Git problems and fixing. Death system.
 17.3 | 2h | Falling
-20.3 | 8h | Camera is no longer a child of player
+20.3 | 8h | Camera is no longer a child of player.
 23.3 |6h | Countdown when player falls, new kind of camera controller.
 24.3 | 8h | NatGamemanager initialization and player falling problem.
 30.3 | 6h | Trying to find solutions to falling problem. Player falls and returns below ground.
 6.4 | 6h | Falling finally fixed. Try to make winning conditions.
+9.4 | 4h | Moving platforms.
+11.4 | 2h | Sidepunch and stomp animations with Blender.
+13.4 | 8h | Found Lobbymanager project from asset store. Buggu, would't work, but was semi good example.
+16.4 | 14h | Nearly working lobby, player lives are stored, removed when collides with level border, and player is declared loser if he loses all lives, when only one is alive he is declared winner
+18.4 | 1h | Put logo on gameobject and cleared menu.
+19.4 | 8h | Found solution to strange bug preventing host to return lobby after game. smoothed moving platforms so they won't desynch players
 
 
 
