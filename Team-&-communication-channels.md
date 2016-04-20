@@ -61,8 +61,8 @@ Day | Hours | Description
 12.4 | 4h | Jabber's texture
 13.4 | 3h | Jabber's armature testing
 14.4 | 1h | Jabber's face
+17.4 | 2h | Logo and stage textures
 17.4 | 4h | Copterman's animations and texture
-17.4 | 1h | Stage textures
 19.4 | 1h | Flame effect
 
 # Communication channels
