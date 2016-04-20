@@ -57,6 +57,13 @@ Day | Hours | Description
 24.3 | 2h | Sketched logo and buttons
 30.3 | 1h | Drew button textures
 6.4  | 7h | Modelled Copterman
+11.4 | 7h | Modelled new Jabber
+12.4 | 4h | Jabber's texture
+13.4 | 3h | Jabber's armature testing
+14.4 | 1h | Jabber's face
+17.4 | 4h | Copterman's animations and texture
+17.4 | 1h | Stage textures
+19.4 | 1h | Flame effect
 
 # Communication channels
 
