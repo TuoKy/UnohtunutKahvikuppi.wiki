@@ -53,6 +53,11 @@ Day | Hours | Description
 4.2. | 2h | Main menu sketch and camera options
 5.2. | 1h | Start & Exit button functions.
 5.2. | 4h | WASD movement
+10.2.| 4h | Mouse lock & ignore files
+10.2.| 1h | Player prefab and import blender files
+17.2.| 7h | Proto arena, camera zoom and cursors lock
+24.2.| 1h | 
+
 
 ###Leppänen 
 Day | Hours | Description
