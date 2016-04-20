@@ -9,8 +9,33 @@ Aki Pylväläinen - Art Director - Graphics and animation
 ###Kyttä  
 Day | Hours | Description
 ------------ | ------------- | -------------
-27.1 | 1h | Edited wiki
-30.1| 3h | Studied basics of networking with Unet. Made basic multiplayer game proto
+27.1 | 1h | Edited wiki.
+30.1| 3h | Studied basics of networking with Unet. Made basic multiplayer game proto.
+6.2| 0.5h | Added zoom to camera.
+7.2| 3h | Made syncposition and rotation scripts to player. cleaned code.
+20.2| 2h | Made player prefab smoother, fixed movement to be velocity based, not force based.
+21.2| 4h | Spawnpoints, player network init.
+25.2 | 2h | Game borders, basic respawning, folder structure and working gitignore.
+7.3| 2h | Basic attack animation with blender.
+8.3 | 6h | Set up animations over network. Mostly studying.
+10.3| 7h | Made own network animator. The one Unity provides refused to work with triggers.
+14.3| 4h | Project structure planning and helping others.
+16.3 | 7h | Git problems and fixing. Death system.
+17.3 | 2h | Falling
+20.3 | 8h | Camera is no longer a child of player
+23.3 |6h | Countdown when player falls, new kind of camera controller.
+24.3 | 8h | NatGamemanager initialization and player falling problem.
+30.3 | 6h | Trying to find solutions to falling problem. Player falls and returns below ground.
+6.4 | 6h | Falling finally fixed. Try to make winning conditions.
+
+
+
+
+
+
+
+
+
 
 ###Heinonen  
 Day | Hours | Description
