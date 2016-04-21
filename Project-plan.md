@@ -22,11 +22,11 @@ Project will make use of:
 
  
 # Timetable
-Project will start 27.1 and will end 20.4 to presentation.
+Project will start 27.1 and will end 28.4 to presentation.
 
 Project will be divided in cycles where tickets from backlog will be chosen and added to current workload. If workload is empty a new cycle can be started earlier.
 
-Project will use Scrum-ban and Kanban table can be found [here](https://trello.com/b/lTmP04qm/game-developement)
+Project will use Extremy-ban and Kanban table can be found [here](https://trello.com/b/lTmP04qm/game-developement)
 
 [Project unprofessional and living timetable](https://docs.google.com/spreadsheets/d/1JSRx3BGqg3-mPctc0WB3nSyuWxCkXgNFrX-GwzPIoPs/edit?usp=sharing)
 
