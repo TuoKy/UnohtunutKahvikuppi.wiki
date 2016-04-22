@@ -8,9 +8,11 @@ Smash and Gangbeast combined. Knockout style arena game. Players controls a char
 * Pokemon : Art style. Simple yet charismatic.
 
 # Key features
-* Multiplayer.
+* online Multiplayer.
 * Action oriented gameplay.
 * Easy to learn, hard to master.
+* Multiple stages and characters.
+* Tight and responsive combat.
 * In 3D
 
 # Genre
