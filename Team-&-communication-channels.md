@@ -56,7 +56,32 @@ Day | Hours | Description
 10.2.| 4h | Mouse lock & ignore files
 10.2.| 1h | Player prefab and import blender files
 17.2.| 7h | Proto arena, camera zoom and cursors lock
-24.2.| 1h | 
+24.2.| 1h | Character model fix & git ignore file tweaks
+25.2.| 2h | Hand attack hitboxes
+25.2.| 3h | Skyship level
+26.2.| 2h | Skyship level
+9.3. | 1h | Ground fix
+9.3. | 7h | Attack hitboxes, Skybox & online knockback functionality
+10.3.| 2h | Skyship, box textures & Arena rewamp
+12.3.| 2h | Player class model
+16.3.| 2h | Collision check for local player only
+16.3.| 3h | Animation fixes
+16.3.| 4h | Online knockback update
+17.3.| 1h | Skyship level
+17.3.| 2h | Punch with force values
+20.3.| 3h | Attack direction & camera fixes
+23.3.| 3h | Scoring & update to online knockbacks
+24.3.| 1h | Camera tweaks
+4.4. | 4h | Player knockback to base on sin & cos
+6.4. | 4h | Huge animation rewamp start
+7.4. | 2h | More attack hitboxes
+8.4. | 4h | attack combo start
+10.4.| 4h | Moving platforms
+11.4.| 2h | Functionality to sidepunch & stomp attack 
+13.4.| 3h | Player component tweaks and animation rewamp 0.5
+17.4.| 4h | Animation rewamp 1.0 ready
+20.4.| 3h | Combo 1.0 ready
+20.4.| 3h | Fixes for smoother presentation experience
 
 
 ###Leppänen 
