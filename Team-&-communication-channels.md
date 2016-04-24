@@ -27,7 +27,7 @@ Day | Hours | Description
 24.3 | 8h | NatGamemanager initialization and player falling problem.
 30.3 | 6h | Trying to find solutions to falling problem. Player falls and returns below ground.
 6.4 | 6h | Falling finally fixed. Try to make winning conditions.
-9.4 | 4h | Moving platforms.
+9.4 | 4h | Moving platforms and script which keeps player on them.
 11.4 | 2h | Sidepunch and stomp animations with Blender.
 13.4 | 8h | Found Lobbymanager project from asset store. Buggu, would't work, but was semi good example.
 16.4 | 14h | Nearly working lobby, player lives are stored, removed when collides with level border, and player is declared loser if he loses all lives, when only one is alive he is declared winner
