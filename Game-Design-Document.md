@@ -30,3 +30,4 @@ As the games aesthetic is cartoony, playful and action oriented sound design sho
 ![GameUseCase](http://student.labranet.jamk.fi/~H3408/asd/PlayerHasClasses.PNG)  
 # Platform(s)
 PC
+# Post mortem
