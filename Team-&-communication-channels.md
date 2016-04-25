@@ -82,6 +82,7 @@ Day | Hours | Description
 17.4.| 4h | Animation rewamp 1.0 ready
 20.4.| 3h | Combo 1.0 ready
 20.4.| 3h | Fixes for smoother presentation experience
+25.4.| 3h | Group testing
 
 
 ###Leppänen 
