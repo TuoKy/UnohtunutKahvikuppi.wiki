@@ -128,7 +128,7 @@ Day | Hours | Description
 19.4 | 1h | Flame effect
 20.4 | 4h | Made DarkJabber & DarkHadouken prefabs and burst effect
 21.4 | 2h | Made ground stomping and hit effects
-25.4 | 3h | Made hud and life images
+25.4 | 3h | Made hud panel and life images
 
 # Communication channels
 
