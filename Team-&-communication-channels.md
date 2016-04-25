@@ -125,6 +125,8 @@ Day | Hours | Description
 17.4 | 2h | Logo and stage textures
 17.4 | 4h | Copterman's animations and texture
 19.4 | 1h | Flame effect
+20.4 | 4h | Made DarkJabber & DarkHadouken prefabs and burst effect
+21.4 | 2h | Made ground stomping and hit effects
 
 # Communication channels
 
