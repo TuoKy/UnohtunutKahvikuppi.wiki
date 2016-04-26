@@ -34,7 +34,7 @@ Day | Hours | Description
 18.4 | 1h | Put logo on gameobject and cleared menu.
 19.4 | 8h | Found solution to strange bug preventing host to return lobby after game. smoothed moving platforms so they won't desynch players.
 24.4 | 8h | Figued how to show other players non local player names and selected colors in game. Was supposed to be ease job. Learned how volatile start is for multiplayer games using network.
-
+25.4 | 3h | Test sessio.
 
 
 
