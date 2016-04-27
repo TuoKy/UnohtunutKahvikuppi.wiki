@@ -32,6 +32,10 @@ Games art direction is heavily influenced by Pokemon with our artists (Aki) own 
 As the games aesthetic is cartoony, playful and action oriented sound design should follow that. Sound effects doesn't need to be realistic. 
 ## Player classes
 ![GameUseCase](http://student.labranet.jamk.fi/~H3408/asd/PlayerHasClasses.PNG)  
+### Jabber
+Our main character. He is pretty classical brawler character focusing on punches and kicks. He's moderately fast and moderately strong. He also can strech his arms and legs.
+### Copter man
+
 # Platform(s)
 PC
 # Post mortem
