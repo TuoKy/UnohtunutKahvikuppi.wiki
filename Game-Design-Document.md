@@ -31,7 +31,12 @@ Games art direction is heavily influenced by Pokemon with our artists (Aki) own 
 
 ### Jabber
 Our main character. He is pretty classical brawler character focusing on punches and kicks. He's moderately fast and moderately strong. He also can strech his arms and legs.
-### Copter man
+### Copterman
+Copterman is small little dude, who is relatively weak, but is fast and can fly. His main attacks are spinning around creating spherical area of attacks and wind cut projectile attacks.
+### Lizard creature
+Flaming mid range fighter. Uses fire attacks and sharp claws. A little slower character than Jabber, but has longer range.
+### Wall dude
+
 
 ## Sound design
 As the games aesthetic is cartoony, playful and action oriented sound design should follow that. Sound effects doesn't need to be realistic. 
