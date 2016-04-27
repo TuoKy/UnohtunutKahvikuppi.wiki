@@ -24,17 +24,19 @@ This games core focus is gameplay. Gameplay should be smooth and responsive. It 
 Combat is big part of gameplay. 
 ## Art direction
 Games art direction is heavily influenced by Pokemon with our artists (Aki) own flavor.
-##  Concept art
+##  Concept art & Characters
 ![](http://student.labranet.jamk.fi/~H3187/knockout_arena/concept_art/ka-characters.png)
 ![](http://student.labranet.jamk.fi/~H3187/knockout_arena/concept_art/ka-mockup.png)
 ![](http://student.labranet.jamk.fi/~H3187/knockout_arena/concept_art/ka-character-moves.png)
+
+### Jabber
+Our main character. He is pretty classical brawler character focusing on punches and kicks. He's moderately fast and moderately strong. He also can strech his arms and legs.
+### Copter man
+
 ## Sound design
 As the games aesthetic is cartoony, playful and action oriented sound design should follow that. Sound effects doesn't need to be realistic. 
 ## Player classes
 ![GameUseCase](http://student.labranet.jamk.fi/~H3408/asd/PlayerHasClasses.PNG)  
-### Jabber
-Our main character. He is pretty classical brawler character focusing on punches and kicks. He's moderately fast and moderately strong. He also can strech his arms and legs.
-### Copter man
 
 # Platform(s)
 PC
