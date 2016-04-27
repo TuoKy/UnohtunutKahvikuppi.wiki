@@ -18,6 +18,10 @@ Smash and Gangbeast combined. Knockout style arena game. Players controls a char
 # Genre
 Multiplayer arena brawler.
 # Desing
+## Gameplay
+This games core focus is gameplay. Gameplay should be smooth and responsive. It should be joyful just to move around the map. Freedom of movement and feel of scale/speed is important.
+
+Combat is big part of gameplay. 
 ## Art direction
 Games art direction is heavily influenced by Pokemon with our artists (Aki) own flavor.
 ##  Concept art
