@@ -33,9 +33,9 @@ Games art direction is heavily influenced by Pokemon with our artists (Aki) own 
 Our main character. He is pretty classical brawler character focusing on punches and kicks. He's moderately fast and moderately strong. He also can strech his arms and legs.
 ### Copterman
 Copterman is small little dude, who is relatively weak, but is fast and can fly. His main attacks are spinning around creating spherical area of attacks and wind cut projectile attacks.
-### Lizard creature
+### Bullygon
 Flaming mid range fighter. Uses fire attacks and sharp claws. A little slower character than Jabber, but has longer range.
-### Wall dude
+### Roblate
 
 
 ## Sound design
