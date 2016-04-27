@@ -36,7 +36,7 @@ Copterman is small little dude, who is relatively weak, but is fast and can fly.
 ### Bullygon
 Flaming mid range fighter. Uses fire attacks and sharp claws. A little slower character than Jabber, but has longer range.
 ### Roblate
-Huge and slow heavy hitting fighter.
+Huge and slow heavy hitting fighter. Has great defence and great offence, but lacks in speed and agility.
 
 ## Sound design
 As the games aesthetic is cartoony, playful and action oriented sound design should follow that. Sound effects doesn't need to be realistic. 
