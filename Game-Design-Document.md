@@ -39,10 +39,10 @@ Flaming mid range fighter. Uses fire attacks and sharp claws. A little slower ch
 Huge and slow heavy hitting fighter. Has great defence and great offence, but lacks in speed and agility.
 
 ### Level
-We probably have time to do only one level. Will be arena with moving platform and some small items.
+We probably have time to do only one level. Will be arena with moving platform and some small items.   
 ![GameUseCase](http://student.labranet.jamk.fi/~H3408/asd/isItGood.PNG)  
 
-New level which was done much later:
+New level which was done much later:    
 ![GameUseCase](http://student.labranet.jamk.fi/~H3408/asd/NewLevel.PNG)  
 
 ## Sound design
