@@ -89,7 +89,8 @@ Day | Hours | Description
 Day | Hours | Description
 ------------ | ------------- | -------------
 27.1. | 1h | Started the project
-25.2. | 3h | Studied Unity networking
+18.2. | 4h | Studied Unity networking
+25.2. | 4h | More Unity networking
 3.3. | 5h | Studied more Unity networking and NetworkManager
 9.3. | 3h | Started game menus
 14.3. | 7h | Made matchmaking script
