@@ -93,10 +93,10 @@ Day | Hours | Description
 3.3. | 5h | Studied more Unity networking and NetworkManager
 9.3. | 3h | Started game menus
 14.3. | 7h | Made matchmaking script
-15.3. | 6h | Made matchmaking list
-16.3. | 4h | General improvements and fixes to matchmaking
+15.3. | 7h | Made matchmaking list
+16.3. | 6h | General improvements and fixes to matchmaking
 17.3. | 3h | "Pause-menu" for game and improvements to startmenu
-21.3. | 4h | Lan-game works
+21.3. | 5h | Lan-game works
 23.3. | 7h | Menu fixes, game disconnect, player lives and hp(percent) visible and player score changes
 24.3. | 3h | Fixes to jabber animator
 4.4. | 4h | Made hitboxes for different attacks
