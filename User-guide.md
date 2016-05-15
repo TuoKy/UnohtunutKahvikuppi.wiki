@@ -1,8 +1,8 @@
 # Starting game
+![lobby1](https://i.imgur.com/BAPGLNV.png)
 Simply click executable file. In main menu you can select to set up lobby on servers provided by Unity. Currently only 20 simultaneous connections can be used. Other button is to search said servers.
 
-![lobby1](https://i.imgur.com/BAPGLNV.png)
-
+![lobby2](https://i.imgur.com/5uOvZ5w.png)
 Below those buttons are buttons to create local lobbies. Those can be connected from same computer or via LAN. Dedicated server feature is not tested.
 
 ## Lobby
