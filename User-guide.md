@@ -1,6 +1,7 @@
 # Downloads
 * [Windows](https://www.dropbox.com/s/10w7pvbfqgpoot3/KnockoutArena%20Windows.zip?dl=0)
-* [Mac](https://www.dropbox.com/s/4nwh0mcl53hbtf9/KnockoutArena%20Mac.zip?dl=0) 
+* [Mac](https://www.dropbox.com/s/4nwh0mcl53hbtf9/KnockoutArena%20Mac.zip?dl=0)  
+
 Mirror:
 * [Windows](https://drive.google.com/file/d/0BxyHsIYdLnYyODZFZ0FaWVhsWVk/view?usp=sharing)
 * [Mac](https://drive.google.com/file/d/0BxyHsIYdLnYyMHNrNFhtN1dzV0k/view?usp=sharing)
