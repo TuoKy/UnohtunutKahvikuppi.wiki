@@ -1,5 +1,5 @@
 # Starting game
-Simply click executable file. In main menu You can select to set up lobby on servers provided by Unity. Currently only 20 simultaneus connections can be used. Other button is to search said servers.
+Simply click executable file. In main menu you can select to set up lobby on servers provided by Unity. Currently only 20 simultaneous connections can be used. Other button is to search said servers.
 
 Below those buttons are buttons to create local lobbies. Those can be connected from same computer or via LAN. Dedicated server feature is not tested.
 
@@ -7,14 +7,14 @@ Below those buttons are buttons to create local lobbies. Those can be connected 
 In lobby player can change their name and color which are used in game to recognize other players. When all players are connected click "Ready" button. During testing this required one player to be ready. Build version should require 2 players to be ready.
 
 ## In Game
-Players spawn in prearranged positions and when they spawn again they are given one of the random spawn positions. Goal of the game is to knock other players from platforms to ocean. Player can hit other players with controls descriped below:
+Players spawn in prearranged positions and when they spawn again they are given one of the random spawn positions. Goal of the game is to knock other players from platforms to ocean. Player can hit other players with controls described below:
 ### Controls
 * wasd : movement
 * Space : Jump, can double jump
 * Right mousebutton : Block. Currently does nothing but sets animation
-* Left mousebutton : Short jab. Repeatly clicking activates combo which uses kick aswell
+* Left mousebutton : Short jab. Repeatedly clicking activates combo which uses kick as well
 * Q : Stomp attack. jump above other player and while 
-* E : Right long punch. Most usefull attack currently
+* E : Right long punch. Most useful attack currently
 * 1 : Side Hook.
 * F : Ranged attack nicknamed Hadouken 
 
