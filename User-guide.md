@@ -11,7 +11,7 @@ To test the game, we suggest you to start 2 clients and local host a game with "
 Or if you happen to have second player for testing, just create a room with Matchmaker "Create" button. Then second player searches for all online games and the room should be found.
 
 ## Lobby
-In lobby player can change their name and color which are used in game to recognize other players. When all players are connected click "Ready" button. During testing this required one player to be ready. Build version should require 2 players to be ready.
+In lobby player can change their name and color which are used in game to recognize other players. When all players are connected click "Ready" button. During testing this required one player to be ready. Build version should require 2 or more players to be ready.
 
 ## In Game
 Players spawn in prearranged positions and when they spawn again they are given one of the random spawn positions. Goal of the game is to knock other players from platforms to ocean. Hitting other players causes their percentage to increase. More percentage you have, further you will get knocked back. Player can hit other players with controls described below:
