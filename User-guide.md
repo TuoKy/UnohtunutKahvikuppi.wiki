@@ -1,6 +1,9 @@
 # Downloads
 * [Windows](https://www.dropbox.com/s/10w7pvbfqgpoot3/KnockoutArena%20Windows.zip?dl=0)
 * [Mac](https://www.dropbox.com/s/4nwh0mcl53hbtf9/KnockoutArena%20Mac.zip?dl=0)
+Mirror:
+* [Windows](https://drive.google.com/file/d/0BxyHsIYdLnYyODZFZ0FaWVhsWVk/view?usp=sharing)
+* [Mac](https://drive.google.com/file/d/0BxyHsIYdLnYyMHNrNFhtN1dzV0k/view?usp=sharing)
 
 # Starting the game
 Simply click executable file. It is recommended to play this with a friend, for that is how it was intended to play, but you can also test the game out with 2 clients. Currently game doesn't support singleplayer mode.
