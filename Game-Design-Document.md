@@ -54,4 +54,3 @@ As the games aesthetic is cartoony, playful and action oriented sound design sho
 
 # Platform(s)
 PC
-# Post mortem
