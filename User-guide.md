@@ -1,3 +1,6 @@
+# Downloads
+* [Windows](https://www.dropbox.com/home/Koulu/KnockoutArena?preview=KnockoutArena+Windows.zip)
+
 # Starting the game
 Simply click executable file. It is recommended to play this with a friend, for that is how it was intended to play, but you can also test the game out with 2 clients. Currently game doesn't support singleplayer mode.
 ![lobby1](https://i.imgur.com/BAPGLNV.png)
