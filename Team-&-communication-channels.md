@@ -6,7 +6,7 @@ Mikko Leppänen - Code slav - Game structure & menus
 Aki Pylväläinen - Art Director - Graphics and animation  
 
 ## Hours
-###Kyttä  
+### Kyttä  
 Day | Hours | Description
 ------------ | ------------- | -------------
 27.1 | 1h | Edited wiki.
@@ -43,7 +43,7 @@ Day | Hours | Description
 
 
 
-###Heinonen  
+### Heinonen  
 Day | Hours | Description
 ------------ | ------------- | -------------
 27.1.| 2h | Edited wiki
@@ -85,7 +85,7 @@ Day | Hours | Description
 25.4.| 3h | Group testing
 
 
-###Leppänen 
+### Leppänen 
 Day | Hours | Description
 ------------ | ------------- | -------------
 27.1. | 1h | Started the project
@@ -112,7 +112,7 @@ Day | Hours | Description
 27.4. | 2h | Changes to flame effects
 
 
-###Pylväläinen   
+### Pylväläinen   
 Day | Hours | Description
 ------------ | ------------- | -------------
 27.1 | 5h | Concept art
