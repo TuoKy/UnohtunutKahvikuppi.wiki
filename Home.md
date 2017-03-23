@@ -4,6 +4,6 @@ Welcome to the UnohtunutKahvikuppi wiki!
 
 [[Game Design document]]
 
-[[Members]]
+[[Team-&-communication-channels]]
 
 [[FAQ]]
