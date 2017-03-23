@@ -1,9 +1,9 @@
 Welcome to the UnohtunutKahvikuppi wiki!
 
-[Project plan](Project plan)
+[[Project plan]]
 
-[Game Design document](Game Design Document)
+[[Game Design document]]
 
-[Members](Team & communication channels)
+[[Members]]
 
-[FAQ](FAQ)
+[[FAQ]]
